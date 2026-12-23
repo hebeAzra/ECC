@@ -1,0 +1,7 @@
+interface:
+  display_name: "Kotlin Patterns"
+  short_description: "Idiomatic Kotlin patterns, best practices, and conventions for"
+  brand_color: "#2563EB"
+  default_prompt: "Use $kotlin-patterns for this task."
+policy:
+  allow_implicit_invocation: true

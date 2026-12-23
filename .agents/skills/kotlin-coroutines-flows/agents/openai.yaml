@@ -1,0 +1,7 @@
+interface:
+  display_name: "Kotlin Coroutines Flows"
+  short_description: "Kotlin Coroutines and Flow patterns for Android and KMP —"
+  brand_color: "#2563EB"
+  default_prompt: "Use $kotlin-coroutines-flows for this task."
+policy:
+  allow_implicit_invocation: true

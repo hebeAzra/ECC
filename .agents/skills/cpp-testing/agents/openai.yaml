@@ -1,0 +1,7 @@
+interface:
+  display_name: "Cpp Testing"
+  short_description: "Use only when writing/updating/fixing C++ tests, configuring"
+  brand_color: "#2563EB"
+  default_prompt: "Use $cpp-testing for this task."
+policy:
+  allow_implicit_invocation: true

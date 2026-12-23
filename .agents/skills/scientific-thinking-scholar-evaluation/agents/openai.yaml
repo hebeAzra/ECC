@@ -1,0 +1,7 @@
+interface:
+  display_name: "Scientific Thinking Scholar Evaluation"
+  short_description: "Structured scholarly-work evaluation for papers, proposals,"
+  brand_color: "#2563EB"
+  default_prompt: "Use $scientific-thinking-scholar-evaluation for this task."
+policy:
+  allow_implicit_invocation: true

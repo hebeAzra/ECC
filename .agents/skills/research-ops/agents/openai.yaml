@@ -1,0 +1,7 @@
+interface:
+  display_name: "Research Ops"
+  short_description: "Evidence-first current-state research workflow for ECC. Use"
+  brand_color: "#2563EB"
+  default_prompt: "Use $research-ops for this task."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,7 @@
+interface:
+  display_name: "Docker Patterns"
+  short_description: "Docker and Docker Compose patterns for local development,"
+  brand_color: "#2563EB"
+  default_prompt: "Use $docker-patterns for this task."
+policy:
+  allow_implicit_invocation: true

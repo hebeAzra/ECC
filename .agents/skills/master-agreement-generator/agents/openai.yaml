@@ -1,0 +1,7 @@
+interface:
+  display_name: "Master Agreement Generator"
+  short_description: "Generate review drafts of counterparty master agreements from"
+  brand_color: "#2563EB"
+  default_prompt: "Use $master-agreement-generator for this task."
+policy:
+  allow_implicit_invocation: true

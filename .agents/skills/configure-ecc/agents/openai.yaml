@@ -1,0 +1,7 @@
+interface:
+  display_name: "Configure Ecc"
+  short_description: "Run the conversational ECC setup wizard inside the current"
+  brand_color: "#2563EB"
+  default_prompt: "Use $configure-ecc for this task."
+policy:
+  allow_implicit_invocation: true

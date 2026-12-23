@@ -1,0 +1,7 @@
+interface:
+  display_name: "Swift Concurrency 6 2"
+  short_description: "Swift 6.2 Approachable Concurrency — single-threaded by"
+  brand_color: "#2563EB"
+  default_prompt: "Use $swift-concurrency-6-2 for this task."
+policy:
+  allow_implicit_invocation: true

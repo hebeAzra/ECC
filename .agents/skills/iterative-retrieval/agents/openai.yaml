@@ -1,0 +1,7 @@
+interface:
+  display_name: "Iterative Retrieval"
+  short_description: "Pattern for progressively refining context retrieval to solve"
+  brand_color: "#2563EB"
+  default_prompt: "Use $iterative-retrieval for this task."
+policy:
+  allow_implicit_invocation: true

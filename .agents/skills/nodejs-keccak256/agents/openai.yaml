@@ -1,0 +1,7 @@
+interface:
+  display_name: "Nodejs Keccak256"
+  short_description: "Prevent Ethereum hashing bugs in JavaScript and TypeScript."
+  brand_color: "#2563EB"
+  default_prompt: "Use $nodejs-keccak256 for this task."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,7 @@
+interface:
+  display_name: "Osint Investigation"
+  short_description: "Sparse-clue OSINT investigation methodology for extracting"
+  brand_color: "#2563EB"
+  default_prompt: "Use $osint-investigation for this task."
+policy:
+  allow_implicit_invocation: true

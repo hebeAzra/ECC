@@ -1,0 +1,7 @@
+interface:
+  display_name: "Logistics Exception Management"
+  short_description: "Codified freight-exception handling expertise for shipment"
+  brand_color: "#2563EB"
+  default_prompt: "Use $logistics-exception-management for this task."
+policy:
+  allow_implicit_invocation: true

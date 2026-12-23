@@ -1,0 +1,7 @@
+interface:
+  display_name: "Cost Aware Llm Pipeline"
+  short_description: "Cost optimization patterns for LLM API usage — model routing by"
+  brand_color: "#2563EB"
+  default_prompt: "Use $cost-aware-llm-pipeline for this task."
+policy:
+  allow_implicit_invocation: true

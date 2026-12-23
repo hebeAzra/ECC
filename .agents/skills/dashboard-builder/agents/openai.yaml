@@ -1,0 +1,7 @@
+interface:
+  display_name: "Dashboard Builder"
+  short_description: "Build monitoring dashboards that answer real operator questions"
+  brand_color: "#2563EB"
+  default_prompt: "Use $dashboard-builder for this task."
+policy:
+  allow_implicit_invocation: true

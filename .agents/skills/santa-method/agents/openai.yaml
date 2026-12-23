@@ -1,0 +1,7 @@
+interface:
+  display_name: "Santa Method"
+  short_description: "Multi-agent adversarial verification: two independent reviewers"
+  brand_color: "#2563EB"
+  default_prompt: "Use $santa-method for this task."
+policy:
+  allow_implicit_invocation: true

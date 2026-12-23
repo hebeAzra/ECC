@@ -1,0 +1,7 @@
+interface:
+  display_name: "Make Interfaces Feel Better"
+  short_description: "Apply concrete design-engineering details that make interfaces"
+  brand_color: "#2563EB"
+  default_prompt: "Use $make-interfaces-feel-better for this task."
+policy:
+  allow_implicit_invocation: true

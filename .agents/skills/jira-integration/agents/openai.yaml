@@ -1,0 +1,7 @@
+interface:
+  display_name: "Jira Integration"
+  short_description: "Retrieves Jira tickets, analyzes requirements, updates ticket"
+  brand_color: "#2563EB"
+  default_prompt: "Use $jira-integration for this task."
+policy:
+  allow_implicit_invocation: true

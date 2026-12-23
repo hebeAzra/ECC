@@ -1,6 +1,8 @@
 ---
 name: verification-loop
 description: Verify coding changes with project-pinned build, type, lint, test, security, and diff checks. Use when verifying work after completing a feature or refactor, before creating a PR, or when quality gates must pass.
+metadata:
+  origin: ECC
 license: MIT
 ---
 

@@ -1,0 +1,7 @@
+interface:
+  display_name: "Customer Billing Ops"
+  short_description: "Operate customer billing workflows such as subscriptions,"
+  brand_color: "#2563EB"
+  default_prompt: "Use $customer-billing-ops for this task."
+policy:
+  allow_implicit_invocation: true

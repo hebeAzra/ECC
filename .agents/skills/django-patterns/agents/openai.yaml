@@ -1,0 +1,7 @@
+interface:
+  display_name: "Django Patterns"
+  short_description: "Django architecture patterns, REST API design with DRF, ORM"
+  brand_color: "#2563EB"
+  default_prompt: "Use $django-patterns for this task."
+policy:
+  allow_implicit_invocation: true

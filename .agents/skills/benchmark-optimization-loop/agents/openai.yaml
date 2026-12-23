@@ -1,0 +1,7 @@
+interface:
+  display_name: "Benchmark Optimization Loop"
+  short_description: "Turn a user's improvement goal into a bounded benchmark-guided"
+  brand_color: "#2563EB"
+  default_prompt: "Use $benchmark-optimization-loop for this task."
+policy:
+  allow_implicit_invocation: true

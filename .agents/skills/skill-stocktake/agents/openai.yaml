@@ -1,0 +1,7 @@
+interface:
+  display_name: "Skill Stocktake"
+  short_description: "Use when auditing Claude skills and commands for quality."
+  brand_color: "#2563EB"
+  default_prompt: "Use $skill-stocktake for this task."
+policy:
+  allow_implicit_invocation: true

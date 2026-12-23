@@ -1,0 +1,7 @@
+interface:
+  display_name: "Issue Review"
+  short_description: "Review a GitHub issue the way /code-review reviews a PR."
+  brand_color: "#2563EB"
+  default_prompt: "Use $issue-review for this task."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,7 @@
+interface:
+  display_name: "Defi Amm Security"
+  short_description: "Security checklist for Solidity AMM contracts, liquidity pools,"
+  brand_color: "#2563EB"
+  default_prompt: "Use $defi-amm-security for this task."
+policy:
+  allow_implicit_invocation: true

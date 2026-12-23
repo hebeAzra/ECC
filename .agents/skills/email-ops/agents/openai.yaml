@@ -1,0 +1,7 @@
+interface:
+  display_name: "Email Ops"
+  short_description: "Evidence-first mailbox triage, drafting, send verification, and"
+  brand_color: "#2563EB"
+  default_prompt: "Use $email-ops for this task."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,7 @@
+interface:
+  display_name: "Openclaw Persona Forge"
+  short_description: "为 OpenClaw AI Agent 锻造完整的龙虾灵魂方案。根据用户偏好或随机抽卡，"
+  brand_color: "#2563EB"
+  default_prompt: "Use $openclaw-persona-forge for this task."
+policy:
+  allow_implicit_invocation: true

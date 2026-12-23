@@ -1,0 +1,7 @@
+interface:
+  display_name: "Continuous Agent Loop"
+  short_description: "Patterns for continuous autonomous agent loops with quality"
+  brand_color: "#2563EB"
+  default_prompt: "Use $continuous-agent-loop for this task."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,7 @@
+interface:
+  display_name: "Token Budget Advisor"
+  short_description: "Offer a choice of response depth (25%/50%/75%/100%) with token"
+  brand_color: "#2563EB"
+  default_prompt: "Use $token-budget-advisor for this task."
+policy:
+  allow_implicit_invocation: true

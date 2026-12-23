@@ -1,0 +1,7 @@
+interface:
+  display_name: "Laravel Patterns"
+  short_description: "Laravel architecture patterns, routing/controllers, Eloquent"
+  brand_color: "#2563EB"
+  default_prompt: "Use $laravel-patterns for this task."
+policy:
+  allow_implicit_invocation: true

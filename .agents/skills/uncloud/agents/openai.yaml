@@ -1,0 +1,7 @@
+interface:
+  display_name: "Uncloud"
+  short_description: "Use when managing an Uncloud cluster — deploying services,"
+  brand_color: "#2563EB"
+  default_prompt: "Use $uncloud for this task."
+policy:
+  allow_implicit_invocation: true

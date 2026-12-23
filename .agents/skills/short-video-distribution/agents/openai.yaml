@@ -1,0 +1,7 @@
+interface:
+  display_name: "Short Video Distribution"
+  short_description: "Ship a finished vertical video to TikTok, YouTube Shorts, and"
+  brand_color: "#2563EB"
+  default_prompt: "Use $short-video-distribution for this task."
+policy:
+  allow_implicit_invocation: true

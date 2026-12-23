@@ -1,0 +1,7 @@
+interface:
+  display_name: "Counterparty Channel Discipline"
+  short_description: "Per-channel strict prompts, mention gating, silent observation,"
+  brand_color: "#2563EB"
+  default_prompt: "Use $counterparty-channel-discipline for this task."
+policy:
+  allow_implicit_invocation: true

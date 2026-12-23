@@ -1,0 +1,15 @@
+---
+description: "ECC performance: context use and build-failure handling"
+alwaysApply: false
+---
+# Performance
+
+## Context
+
+Save the remaining context window for large refactors, multi-file features, and debugging across files. Single-file edits, small utilities, docs, and simple bug fixes can use more of the available context.
+
+## Build failures
+
+1. Read the error before changing code.
+2. Use the `build-error-resolver` subagent when a separate build-fix pass is useful.
+3. Fix incrementally and re-run the failing command after each fix.

@@ -1,0 +1,7 @@
+interface:
+  display_name: "Seo"
+  short_description: "Audit, plan, and implement SEO improvements across technical"
+  brand_color: "#2563EB"
+  default_prompt: "Use $seo for this task."
+policy:
+  allow_implicit_invocation: true

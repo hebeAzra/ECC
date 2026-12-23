@@ -1,0 +1,7 @@
+interface:
+  display_name: "Project Flow Ops"
+  short_description: "Operate execution flow across GitHub and Linear by triaging"
+  brand_color: "#2563EB"
+  default_prompt: "Use $project-flow-ops for this task."
+policy:
+  allow_implicit_invocation: true

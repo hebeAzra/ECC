@@ -1,0 +1,7 @@
+interface:
+  display_name: "Ui Demo"
+  short_description: "Record polished UI demo videos using Playwright. Use when the"
+  brand_color: "#2563EB"
+  default_prompt: "Use $ui-demo for this task."
+policy:
+  allow_implicit_invocation: true

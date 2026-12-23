@@ -1,0 +1,7 @@
+interface:
+  display_name: "Fastapi Patterns"
+  short_description: "FastAPI best practices covering project structure, Pydantic v2"
+  brand_color: "#2563EB"
+  default_prompt: "Use $fastapi-patterns for this task."
+policy:
+  allow_implicit_invocation: true

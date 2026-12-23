@@ -1,0 +1,7 @@
+interface:
+  display_name: "Prompt Optimizer"
+  short_description: "Analyze draft prompts, detect intent and missing context, match"
+  brand_color: "#2563EB"
+  default_prompt: "Use $prompt-optimizer for this task."
+policy:
+  allow_implicit_invocation: true

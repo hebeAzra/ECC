@@ -1,0 +1,7 @@
+interface:
+  display_name: "Data Throughput Accelerator"
+  short_description: "Diagnose and accelerate large data movement — ingestion,"
+  brand_color: "#2563EB"
+  default_prompt: "Use $data-throughput-accelerator for this task."
+policy:
+  allow_implicit_invocation: true

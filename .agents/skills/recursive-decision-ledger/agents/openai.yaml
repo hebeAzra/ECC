@@ -1,0 +1,7 @@
+interface:
+  display_name: "Recursive Decision Ledger"
+  short_description: "Run repeated rollouts ('Prime Gauss' style recursive prompting)"
+  brand_color: "#2563EB"
+  default_prompt: "Use $recursive-decision-ledger for this task."
+policy:
+  allow_implicit_invocation: true

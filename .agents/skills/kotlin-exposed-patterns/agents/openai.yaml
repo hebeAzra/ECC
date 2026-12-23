@@ -1,0 +1,7 @@
+interface:
+  display_name: "Kotlin Exposed Patterns"
+  short_description: "JetBrains Exposed ORM patterns including DSL queries, DAO"
+  brand_color: "#2563EB"
+  default_prompt: "Use $kotlin-exposed-patterns for this task."
+policy:
+  allow_implicit_invocation: true

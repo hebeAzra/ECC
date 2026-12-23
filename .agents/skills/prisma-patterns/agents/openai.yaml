@@ -1,0 +1,7 @@
+interface:
+  display_name: "Prisma Patterns"
+  short_description: "Prisma ORM patterns for TypeScript backends — schema design,"
+  brand_color: "#2563EB"
+  default_prompt: "Use $prisma-patterns for this task."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,7 @@
+interface:
+  display_name: "Parallel Execution Optimizer"
+  short_description: "Speed up a task by turning it into a dependency graph of"
+  brand_color: "#2563EB"
+  default_prompt: "Use $parallel-execution-optimizer for this task."
+policy:
+  allow_implicit_invocation: true

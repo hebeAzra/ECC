@@ -1,0 +1,7 @@
+interface:
+  display_name: "Accessibility"
+  short_description: "Design, implement, and audit accessible UI to WCAG 2.2 Level AA"
+  brand_color: "#2563EB"
+  default_prompt: "Use $accessibility for this task."
+policy:
+  allow_implicit_invocation: true

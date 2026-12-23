@@ -1,0 +1,7 @@
+interface:
+  display_name: "Rails Patterns"
+  short_description: "Ruby on Rails framework patterns for Rails 7.1+ and 8.x apps."
+  brand_color: "#2563EB"
+  default_prompt: "Use $rails-patterns for this task."
+policy:
+  allow_implicit_invocation: true

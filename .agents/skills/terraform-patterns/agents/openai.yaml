@@ -1,0 +1,7 @@
+interface:
+  display_name: "Terraform Patterns"
+  short_description: "Terraform and OpenTofu infrastructure-as-code patterns for"
+  brand_color: "#2563EB"
+  default_prompt: "Use $terraform-patterns for this task."
+policy:
+  allow_implicit_invocation: true

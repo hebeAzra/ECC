@@ -1,0 +1,7 @@
+interface:
+  display_name: "Yoruba Localization Testing"
+  short_description: "Test Yoruba (yo) and English bilingual interfaces for tone"
+  brand_color: "#2563EB"
+  default_prompt: "Use $yoruba-localization-testing for this task."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,7 @@
+interface:
+  display_name: "Canary Watch"
+  short_description: "Monitors and verifies deployed URLs after releases by checking"
+  brand_color: "#2563EB"
+  default_prompt: "Use $canary-watch for this task."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,7 @@
+interface:
+  display_name: "Workspace Surface Audit"
+  short_description: "Audit the active repo, MCP servers, plugins, connectors, env"
+  brand_color: "#2563EB"
+  default_prompt: "Use $workspace-surface-audit for this task."
+policy:
+  allow_implicit_invocation: true

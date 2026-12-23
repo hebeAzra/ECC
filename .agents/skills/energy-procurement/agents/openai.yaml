@@ -1,0 +1,7 @@
+interface:
+  display_name: "Energy Procurement"
+  short_description: "Procure electricity and natural gas for commercial and"
+  brand_color: "#2563EB"
+  default_prompt: "Use $energy-procurement for this task."
+policy:
+  allow_implicit_invocation: true

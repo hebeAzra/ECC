@@ -1,0 +1,7 @@
+interface:
+  display_name: "Orch Build Mvp"
+  short_description: "Orchestrate bootstrapping a working MVP from a design or spec"
+  brand_color: "#2563EB"
+  default_prompt: "Use $orch-build-mvp for this task."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,7 @@
+interface:
+  display_name: "Quality Nonconformance"
+  short_description: "Quality control and non-conformance management for regulated"
+  brand_color: "#2563EB"
+  default_prompt: "Use $quality-nonconformance for this task."
+policy:
+  allow_implicit_invocation: true

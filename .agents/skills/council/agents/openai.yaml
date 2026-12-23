@@ -1,0 +1,7 @@
+interface:
+  display_name: "Council"
+  short_description: "Convene a four-voice council for ambiguous decisions,"
+  brand_color: "#2563EB"
+  default_prompt: "Use $council for this task."
+policy:
+  allow_implicit_invocation: true

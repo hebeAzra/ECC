@@ -1,0 +1,7 @@
+interface:
+  display_name: "Laravel Verification"
+  short_description: "Verification loop for Laravel projects: env checks, linting,"
+  brand_color: "#2563EB"
+  default_prompt: "Use $laravel-verification for this task."
+policy:
+  allow_implicit_invocation: true

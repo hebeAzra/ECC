@@ -1,0 +1,7 @@
+interface:
+  display_name: "Kubernetes Patterns"
+  short_description: "Kubernetes workload patterns, resource management, RBAC,"
+  brand_color: "#2563EB"
+  default_prompt: "Use $kubernetes-patterns for this task."
+policy:
+  allow_implicit_invocation: true

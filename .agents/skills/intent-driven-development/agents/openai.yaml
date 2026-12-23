@@ -1,0 +1,7 @@
+interface:
+  display_name: "Intent Driven Development"
+  short_description: "Turn ambiguous or high-impact product and engineering changes"
+  brand_color: "#2563EB"
+  default_prompt: "Use $intent-driven-development for this task."
+policy:
+  allow_implicit_invocation: true

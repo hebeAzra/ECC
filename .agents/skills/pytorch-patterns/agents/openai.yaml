@@ -1,0 +1,7 @@
+interface:
+  display_name: "Pytorch Patterns"
+  short_description: "PyTorch deep learning patterns and best practices for building"
+  brand_color: "#2563EB"
+  default_prompt: "Use $pytorch-patterns for this task."
+policy:
+  allow_implicit_invocation: true

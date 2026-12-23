@@ -1,0 +1,7 @@
+interface:
+  display_name: "Agent Eval"
+  short_description: "Head-to-head comparison of coding agents (Claude Code, Aider,"
+  brand_color: "#2563EB"
+  default_prompt: "Use $agent-eval for this task."
+policy:
+  allow_implicit_invocation: true

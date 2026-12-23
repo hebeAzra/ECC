@@ -1,0 +1,7 @@
+interface:
+  display_name: "Flutter Dart Code Review"
+  short_description: "Library-agnostic Flutter/Dart code review checklist covering"
+  brand_color: "#2563EB"
+  default_prompt: "Use $flutter-dart-code-review for this task."
+policy:
+  allow_implicit_invocation: true

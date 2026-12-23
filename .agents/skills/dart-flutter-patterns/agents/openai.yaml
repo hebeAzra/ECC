@@ -1,0 +1,7 @@
+interface:
+  display_name: "Dart Flutter Patterns"
+  short_description: "Production-ready Dart and Flutter patterns covering null"
+  brand_color: "#2563EB"
+  default_prompt: "Use $dart-flutter-patterns for this task."
+policy:
+  allow_implicit_invocation: true

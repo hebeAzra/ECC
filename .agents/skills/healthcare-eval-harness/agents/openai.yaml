@@ -1,0 +1,7 @@
+interface:
+  display_name: "Healthcare Eval Harness"
+  short_description: "Patient safety evaluation harness for healthcare application"
+  brand_color: "#2563EB"
+  default_prompt: "Use $healthcare-eval-harness for this task."
+policy:
+  allow_implicit_invocation: true

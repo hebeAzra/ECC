@@ -1,0 +1,7 @@
+interface:
+  display_name: "Hexagonal Architecture"
+  short_description: "Design, implement, and refactor Ports & Adapters systems with"
+  brand_color: "#2563EB"
+  default_prompt: "Use $hexagonal-architecture for this task."
+policy:
+  allow_implicit_invocation: true

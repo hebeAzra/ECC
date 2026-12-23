@@ -1,0 +1,7 @@
+interface:
+  display_name: "Swift Actor Persistence"
+  short_description: "Thread-safe data persistence in Swift using actors — in-memory"
+  brand_color: "#2563EB"
+  default_prompt: "Use $swift-actor-persistence for this task."
+policy:
+  allow_implicit_invocation: true

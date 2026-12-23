@@ -1,0 +1,7 @@
+interface:
+  display_name: "Ralphinho Rfc Pipeline"
+  short_description: "Split an RFC into a multi-agent execution DAG — decompose into"
+  brand_color: "#2563EB"
+  default_prompt: "Use $ralphinho-rfc-pipeline for this task."
+policy:
+  allow_implicit_invocation: true

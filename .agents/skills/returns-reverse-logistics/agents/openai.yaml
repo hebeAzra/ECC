@@ -1,0 +1,7 @@
+interface:
+  display_name: "Returns Reverse Logistics"
+  short_description: "Codified expertise for returns authorization, receipt and"
+  brand_color: "#2563EB"
+  default_prompt: "Use $returns-reverse-logistics for this task."
+policy:
+  allow_implicit_invocation: true

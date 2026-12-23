@@ -1,0 +1,29 @@
+---
+description: "ECC code review standards: when to review, severity, and approval criteria"
+alwaysApply: false
+---
+# Code Review
+
+Review after writing or modifying code, before treating a shared-branch change as ready, and whenever auth, payments, user data, or architecture changes.
+
+## Checklist
+
+- Names and structure are readable.
+- Functions stay focused and nesting stays shallow.
+- Errors are handled explicitly.
+- No hardcoded secrets.
+- New behavior has tests.
+- Coverage for the changed behavior meets the project's 80% target.
+
+## Severity
+
+- CRITICAL: security issue or data loss. Block the change.
+- HIGH: bug or major quality issue. Fix before merge.
+- MEDIUM: maintainability concern. Fix when practical.
+- LOW: optional note.
+
+## Approval
+
+Approve when there are no CRITICAL or HIGH issues. A clean review is a valid result.
+
+Use the `code-reviewer` subagent for a separate review, and the `security-reviewer` subagent when the change touches auth, input handling, queries, files, external APIs, crypto, or payments.

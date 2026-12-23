@@ -1,0 +1,7 @@
+interface:
+  display_name: "Nanoclaw Repl"
+  short_description: "Operate and extend NanoClaw, ECC's zero-dependency"
+  brand_color: "#2563EB"
+  default_prompt: "Use $nanoclaw-repl for this task."
+policy:
+  allow_implicit_invocation: true

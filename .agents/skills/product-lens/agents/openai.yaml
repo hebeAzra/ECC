@@ -1,0 +1,7 @@
+interface:
+  display_name: "Product Lens"
+  short_description: "Validate the why before building through four product"
+  brand_color: "#2563EB"
+  default_prompt: "Use $product-lens for this task."
+policy:
+  allow_implicit_invocation: true

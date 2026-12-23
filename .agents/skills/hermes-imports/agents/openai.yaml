@@ -1,0 +1,7 @@
+interface:
+  display_name: "Hermes Imports"
+  short_description: "Convert local Hermes operator workflows into sanitized ECC"
+  brand_color: "#2563EB"
+  default_prompt: "Use $hermes-imports for this task."
+policy:
+  allow_implicit_invocation: true

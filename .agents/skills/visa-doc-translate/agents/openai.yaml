@@ -1,0 +1,7 @@
+interface:
+  display_name: "Visa Doc Translate"
+  short_description: "Translate visa document images (bank deposit, employment,"
+  brand_color: "#2563EB"
+  default_prompt: "Use $visa-doc-translate for this task."
+policy:
+  allow_implicit_invocation: true

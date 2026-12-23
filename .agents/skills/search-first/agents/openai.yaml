@@ -1,0 +1,7 @@
+interface:
+  display_name: "Search First"
+  short_description: "Research-before-coding workflow: search npm/PyPI, MCP servers,"
+  brand_color: "#2563EB"
+  default_prompt: "Use $search-first for this task."
+policy:
+  allow_implicit_invocation: true

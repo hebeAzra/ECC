@@ -1,0 +1,7 @@
+interface:
+  display_name: "Clickhouse Io"
+  short_description: "ClickHouse database patterns, query optimization, analytics,"
+  brand_color: "#2563EB"
+  default_prompt: "Use $clickhouse-io for this task."
+policy:
+  allow_implicit_invocation: true

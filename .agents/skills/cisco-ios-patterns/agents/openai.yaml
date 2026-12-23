@@ -1,0 +1,7 @@
+interface:
+  display_name: "Cisco Ios Patterns"
+  short_description: "Cisco IOS and IOS-XE review patterns for show commands, config"
+  brand_color: "#2563EB"
+  default_prompt: "Use $cisco-ios-patterns for this task."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,7 @@
+interface:
+  display_name: "Terminal Ops"
+  short_description: "Evidence-first repo execution workflow for ECC. Use when the"
+  brand_color: "#2563EB"
+  default_prompt: "Use $terminal-ops for this task."
+policy:
+  allow_implicit_invocation: true

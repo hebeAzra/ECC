@@ -1,0 +1,7 @@
+interface:
+  display_name: "Rails Security"
+  short_description: "Ruby on Rails security practices for Rails 7.1+ and 8.x apps."
+  brand_color: "#2563EB"
+  default_prompt: "Use $rails-security for this task."
+policy:
+  allow_implicit_invocation: true

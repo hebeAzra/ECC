@@ -1,0 +1,7 @@
+interface:
+  display_name: "Remotion Video Creation"
+  short_description: "Best practices for Remotion - Video creation in React. 29"
+  brand_color: "#2563EB"
+  default_prompt: "Use $remotion-video-creation for this task."
+policy:
+  allow_implicit_invocation: true

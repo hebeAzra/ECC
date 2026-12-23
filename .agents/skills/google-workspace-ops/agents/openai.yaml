@@ -1,0 +1,7 @@
+interface:
+  display_name: "Google Workspace Ops"
+  short_description: "Operate across Google Drive, Docs, Sheets, and Slides as one"
+  brand_color: "#2563EB"
+  default_prompt: "Use $google-workspace-ops for this task."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,7 @@
+interface:
+  display_name: "Golang Testing"
+  short_description: "Go testing patterns including table-driven tests, subtests,"
+  brand_color: "#2563EB"
+  default_prompt: "Use $golang-testing for this task."
+policy:
+  allow_implicit_invocation: true

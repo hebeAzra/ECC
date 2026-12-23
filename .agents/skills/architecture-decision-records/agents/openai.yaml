@@ -1,0 +1,7 @@
+interface:
+  display_name: "Architecture Decision Records"
+  short_description: "Capture architectural decisions as numbered ADR markdown files"
+  brand_color: "#2563EB"
+  default_prompt: "Use $architecture-decision-records for this task."
+policy:
+  allow_implicit_invocation: true

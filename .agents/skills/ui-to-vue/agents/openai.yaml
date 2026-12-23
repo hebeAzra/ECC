@@ -1,0 +1,7 @@
+interface:
+  display_name: "Ui To Vue"
+  short_description: "Use when the user has UI screenshots or design exports that"
+  brand_color: "#2563EB"
+  default_prompt: "Use $ui-to-vue for this task."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,7 @@
+interface:
+  display_name: "Deployment Patterns"
+  short_description: "Deployment workflows, CI/CD pipeline patterns, Docker"
+  brand_color: "#2563EB"
+  default_prompt: "Use $deployment-patterns for this task."
+policy:
+  allow_implicit_invocation: true

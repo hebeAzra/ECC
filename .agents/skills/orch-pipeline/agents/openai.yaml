@@ -1,0 +1,7 @@
+interface:
+  display_name: "Orch Pipeline"
+  short_description: "Shared orchestration engine behind the orch-* skill family —"
+  brand_color: "#2563EB"
+  default_prompt: "Use $orch-pipeline for this task."
+policy:
+  allow_implicit_invocation: true

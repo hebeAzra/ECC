@@ -1,0 +1,7 @@
+interface:
+  display_name: "Homelab Pihole Dns"
+  short_description: "Pi-hole installation, blocklist management, DNS-over-HTTPS"
+  brand_color: "#2563EB"
+  default_prompt: "Use $homelab-pihole-dns for this task."
+policy:
+  allow_implicit_invocation: true

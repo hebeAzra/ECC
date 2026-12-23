@@ -1,0 +1,7 @@
+interface:
+  display_name: "Cpp Coding Standards"
+  short_description: "C++ coding standards based on the C++ Core Guidelines"
+  brand_color: "#2563EB"
+  default_prompt: "Use $cpp-coding-standards for this task."
+policy:
+  allow_implicit_invocation: true

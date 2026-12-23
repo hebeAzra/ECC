@@ -1,0 +1,7 @@
+interface:
+  display_name: "Godot Patterns"
+  short_description: "Idiomatic Godot 4 GDScript patterns - static typing, scene and"
+  brand_color: "#2563EB"
+  default_prompt: "Use $godot-patterns for this task."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,7 @@
+interface:
+  display_name: "Opensource Pipeline"
+  short_description: "Open-source pipeline: fork, sanitize, and package private"
+  brand_color: "#2563EB"
+  default_prompt: "Use $opensource-pipeline for this task."
+policy:
+  allow_implicit_invocation: true

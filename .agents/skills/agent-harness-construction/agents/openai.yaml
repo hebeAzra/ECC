@@ -1,0 +1,7 @@
+interface:
+  display_name: "Agent Harness Construction"
+  short_description: "Design and optimize AI agent action spaces, tool definitions,"
+  brand_color: "#2563EB"
+  default_prompt: "Use $agent-harness-construction for this task."
+policy:
+  allow_implicit_invocation: true

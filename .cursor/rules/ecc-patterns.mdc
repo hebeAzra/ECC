@@ -1,0 +1,17 @@
+---
+description: "ECC implementation patterns: reuse proven structure, repository boundary, and API envelopes"
+alwaysApply: false
+---
+# Patterns
+
+## Reuse
+
+Before writing a new implementation, search the repository and established libraries for a pattern that already solves the problem. Prefer adapting a proven approach over a new abstraction.
+
+## Repository boundary
+
+Keep data access behind a small interface such as find, create, update, and delete. Business logic should depend on that interface, not on the storage mechanism.
+
+## API responses
+
+Use one response shape: a success indicator, a data payload, an error message, and pagination metadata when the endpoint returns a list.

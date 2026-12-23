@@ -1,0 +1,7 @@
+interface:
+  display_name: "Healthcare Phi Compliance"
+  short_description: "Protected Health Information (PHI) and PII compliance patterns"
+  brand_color: "#2563EB"
+  default_prompt: "Use $healthcare-phi-compliance for this task."
+policy:
+  allow_implicit_invocation: true

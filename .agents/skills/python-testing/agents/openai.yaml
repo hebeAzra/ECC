@@ -1,0 +1,7 @@
+interface:
+  display_name: "Python Testing"
+  short_description: "Python testing strategies using pytest, TDD methodology,"
+  brand_color: "#2563EB"
+  default_prompt: "Use $python-testing for this task."
+policy:
+  allow_implicit_invocation: true

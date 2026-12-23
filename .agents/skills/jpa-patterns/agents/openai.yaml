@@ -1,0 +1,7 @@
+interface:
+  display_name: "Jpa Patterns"
+  short_description: "JPA/Hibernate patterns for entity design, relationships, query"
+  brand_color: "#2563EB"
+  default_prompt: "Use $jpa-patterns for this task."
+policy:
+  allow_implicit_invocation: true

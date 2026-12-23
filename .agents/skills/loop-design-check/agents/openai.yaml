@@ -1,0 +1,7 @@
+interface:
+  display_name: "Loop Design Check"
+  short_description: "Design a goal-oriented agent loop or review one for failure"
+  brand_color: "#2563EB"
+  default_prompt: "Use $loop-design-check for this task."
+policy:
+  allow_implicit_invocation: true

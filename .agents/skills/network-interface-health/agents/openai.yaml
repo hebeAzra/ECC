@@ -1,0 +1,7 @@
+interface:
+  display_name: "Network Interface Health"
+  short_description: "Diagnose interface errors, drops, CRCs, duplex mismatches,"
+  brand_color: "#2563EB"
+  default_prompt: "Use $network-interface-health for this task."
+policy:
+  allow_implicit_invocation: true

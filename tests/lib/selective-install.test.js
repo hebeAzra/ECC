@@ -538,6 +538,7 @@ function runTests() {
         env: { ...process.env, HOME: homeDir },
         encoding: 'utf8',
         stdio: ['pipe', 'pipe', 'pipe'],
+        maxBuffer: 8 * 1024 * 1024,
       });
       const parsed = JSON.parse(result);
 
@@ -814,6 +815,7 @@ function runTests() {
         env: { ...process.env, HOME: homeDir },
         encoding: 'utf8',
         stdio: ['pipe', 'pipe', 'pipe'],
+        maxBuffer: 8 * 1024 * 1024,
       });
 
       const json = JSON.parse(output);

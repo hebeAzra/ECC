@@ -1,0 +1,7 @@
+interface:
+  display_name: "Carrier Relationship Management"
+  short_description: "Manage truckload, LTL, and intermodal carrier portfolios:"
+  brand_color: "#2563EB"
+  default_prompt: "Use $carrier-relationship-management for this task."
+policy:
+  allow_implicit_invocation: true

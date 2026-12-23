@@ -1,0 +1,7 @@
+interface:
+  display_name: "Messages Ops"
+  short_description: "Evidence-first live messaging workflow for ECC. Use when the"
+  brand_color: "#2563EB"
+  default_prompt: "Use $messages-ops for this task."
+policy:
+  allow_implicit_invocation: true

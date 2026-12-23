@@ -1,0 +1,7 @@
+interface:
+  display_name: "Metric Reconciliation"
+  short_description: "Reconcile two reports that disagree on the same metric before"
+  brand_color: "#2563EB"
+  default_prompt: "Use $metric-reconciliation for this task."
+policy:
+  allow_implicit_invocation: true

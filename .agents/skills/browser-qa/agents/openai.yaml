@@ -1,0 +1,7 @@
+interface:
+  display_name: "Browser Qa"
+  short_description: "Run automated post-deploy UI verification with a browser"
+  brand_color: "#2563EB"
+  default_prompt: "Use $browser-qa for this task."
+policy:
+  allow_implicit_invocation: true

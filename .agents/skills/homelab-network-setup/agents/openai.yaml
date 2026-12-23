@@ -1,0 +1,7 @@
+interface:
+  display_name: "Homelab Network Setup"
+  short_description: "Practical home and homelab network planning for gateways,"
+  brand_color: "#2563EB"
+  default_prompt: "Use $homelab-network-setup for this task."
+policy:
+  allow_implicit_invocation: true

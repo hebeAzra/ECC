@@ -1,0 +1,7 @@
+interface:
+  display_name: "Scientific Db Openalex Database"
+  short_description: "OpenAlex REST API workflows for cross-disciplinary literature"
+  brand_color: "#2563EB"
+  default_prompt: "Use $scientific-db-openalex-database for this task."
+policy:
+  allow_implicit_invocation: true

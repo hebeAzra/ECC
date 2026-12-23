@@ -1,0 +1,7 @@
+interface:
+  display_name: "Motion Advanced"
+  short_description: "Advanced motion patterns for React / Next.js — drag & drop,"
+  brand_color: "#2563EB"
+  default_prompt: "Use $motion-advanced for this task."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,7 @@
+interface:
+  display_name: "Config Health"
+  short_description: "Runtime configuration integrity monitoring for Claude Code."
+  brand_color: "#2563EB"
+  default_prompt: "Use $config-health for this task."
+policy:
+  allow_implicit_invocation: true

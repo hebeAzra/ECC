@@ -1,0 +1,7 @@
+interface:
+  display_name: "Safety Guard"
+  short_description: "Guard against destructive operations with three modes: Careful"
+  brand_color: "#2563EB"
+  default_prompt: "Use $safety-guard for this task."
+policy:
+  allow_implicit_invocation: true

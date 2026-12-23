@@ -1,0 +1,7 @@
+interface:
+  display_name: "Dynamic Workflow Mode"
+  short_description: "Design task-local harnesses, eval gates, and reusable skill"
+  brand_color: "#2563EB"
+  default_prompt: "Use $dynamic-workflow-mode for this task."
+policy:
+  allow_implicit_invocation: true

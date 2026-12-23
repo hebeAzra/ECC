@@ -1,0 +1,7 @@
+interface:
+  display_name: "Recsys Pipeline Architect"
+  short_description: "Design composable recommendation, ranking, and feed pipelines"
+  brand_color: "#2563EB"
+  default_prompt: "Use $recsys-pipeline-architect for this task."
+policy:
+  allow_implicit_invocation: true

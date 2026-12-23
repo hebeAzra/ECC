@@ -1,0 +1,7 @@
+interface:
+  display_name: "Quarkus Security"
+  short_description: "Quarkus security implementation patterns: JWT and OIDC"
+  brand_color: "#2563EB"
+  default_prompt: "Use $quarkus-security for this task."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,7 @@
+interface:
+  display_name: "Ios Icon Gen"
+  short_description: "Generate iOS app icons as PNG imagesets for Xcode asset"
+  brand_color: "#2563EB"
+  default_prompt: "Use $ios-icon-gen for this task."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,7 @@
+interface:
+  display_name: "Orch Refine Code"
+  short_description: "Orchestrate a behavior-preserving refactor — confirm tests are"
+  brand_color: "#2563EB"
+  default_prompt: "Use $orch-refine-code for this task."
+policy:
+  allow_implicit_invocation: true

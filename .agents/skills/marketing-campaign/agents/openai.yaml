@@ -1,0 +1,7 @@
+interface:
+  display_name: "Marketing Campaign"
+  short_description: "End-to-end marketing campaign planning and execution. Covers"
+  brand_color: "#2563EB"
+  default_prompt: "Use $marketing-campaign for this task."
+policy:
+  allow_implicit_invocation: true

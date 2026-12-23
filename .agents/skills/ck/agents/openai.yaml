@@ -1,0 +1,7 @@
+interface:
+  display_name: "Ck"
+  short_description: "Persistent per-project memory for Claude Code (Context Keeper)"
+  brand_color: "#2563EB"
+  default_prompt: "Use $ck for this task."
+policy:
+  allow_implicit_invocation: true

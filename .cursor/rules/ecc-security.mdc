@@ -1,0 +1,26 @@
+---
+description: "ECC security: secrets, input validation, and the response protocol"
+alwaysApply: true
+---
+# Security
+
+## Before commit
+
+- No hardcoded secrets, API keys, passwords, or tokens.
+- Validate user input.
+- Use parameterized queries.
+- Sanitize HTML output.
+- Keep authentication and authorization checks in place.
+- Do not leak sensitive data in error messages.
+
+## Secrets
+
+Use environment variables or a secret manager. Do not commit credentials. If a secret may have been exposed, stop and treat it as compromised.
+
+## If a security issue is found
+
+1. Stop the current change.
+2. Use the `security-reviewer` subagent when a separate review is useful.
+3. Fix critical issues before continuing.
+4. Rotate exposed secrets.
+5. Look for the same issue elsewhere in the changed area.

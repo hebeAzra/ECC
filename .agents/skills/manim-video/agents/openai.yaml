@@ -1,0 +1,7 @@
+interface:
+  display_name: "Manim Video"
+  short_description: "Build reusable Manim explainers for technical concepts, graphs,"
+  brand_color: "#2563EB"
+  default_prompt: "Use $manim-video for this task."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,7 @@
+interface:
+  display_name: "Perl Testing"
+  short_description: "Perl testing patterns using Test2::V0, Test::More, prove"
+  brand_color: "#2563EB"
+  default_prompt: "Use $perl-testing for this task."
+policy:
+  allow_implicit_invocation: true

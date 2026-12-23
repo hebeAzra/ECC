@@ -1,0 +1,7 @@
+interface:
+  display_name: "Mysql Patterns"
+  short_description: "MySQL and MariaDB schema, query, indexing, transaction,"
+  brand_color: "#2563EB"
+  default_prompt: "Use $mysql-patterns for this task."
+policy:
+  allow_implicit_invocation: true

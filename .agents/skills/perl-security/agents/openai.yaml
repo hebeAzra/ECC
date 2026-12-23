@@ -1,0 +1,7 @@
+interface:
+  display_name: "Perl Security"
+  short_description: "Comprehensive Perl security covering taint mode, input"
+  brand_color: "#2563EB"
+  default_prompt: "Use $perl-security for this task."
+policy:
+  allow_implicit_invocation: true
