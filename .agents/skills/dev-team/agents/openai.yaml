@@ -1,0 +1,7 @@
+interface:
+  display_name: "Dev Team"
+  short_description: "Simulate a collaborative dev team session where multiple"
+  brand_color: "#2563EB"
+  default_prompt: "Use $dev-team for this task."
+policy:
+  allow_implicit_invocation: true

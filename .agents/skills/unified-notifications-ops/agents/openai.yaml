@@ -1,0 +1,7 @@
+interface:
+  display_name: "Unified Notifications Ops"
+  short_description: "Operate notifications as one ECC-native workflow across GitHub,"
+  brand_color: "#2563EB"
+  default_prompt: "Use $unified-notifications-ops for this task."
+policy:
+  allow_implicit_invocation: true

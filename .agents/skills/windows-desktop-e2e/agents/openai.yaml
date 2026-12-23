@@ -1,0 +1,7 @@
+interface:
+  display_name: "Windows Desktop E2E"
+  short_description: "E2E testing for Windows native desktop apps (WPF, WinForms,"
+  brand_color: "#2563EB"
+  default_prompt: "Use $windows-desktop-e2e for this task."
+policy:
+  allow_implicit_invocation: true

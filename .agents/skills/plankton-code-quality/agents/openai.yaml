@@ -1,0 +1,7 @@
+interface:
+  display_name: "Plankton Code Quality"
+  short_description: "Write-time code quality enforcement using Plankton —"
+  brand_color: "#2563EB"
+  default_prompt: "Use $plankton-code-quality for this task."
+policy:
+  allow_implicit_invocation: true

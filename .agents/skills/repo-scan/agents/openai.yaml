@@ -1,0 +1,7 @@
+interface:
+  display_name: "Repo Scan"
+  short_description: "Bootstrap pointer that installs the external repo-scan skill"
+  brand_color: "#2563EB"
+  default_prompt: "Use $repo-scan for this task."
+policy:
+  allow_implicit_invocation: true

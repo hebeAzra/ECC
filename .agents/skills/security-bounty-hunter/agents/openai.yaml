@@ -1,0 +1,7 @@
+interface:
+  display_name: "Security Bounty Hunter"
+  short_description: "Hunt for exploitable, bounty-worthy security issues in"
+  brand_color: "#2563EB"
+  default_prompt: "Use $security-bounty-hunter for this task."
+policy:
+  allow_implicit_invocation: true

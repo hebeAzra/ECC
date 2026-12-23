@@ -1,0 +1,7 @@
+interface:
+  display_name: "Autonomous Loops"
+  short_description: "Patterns and architectures for autonomous Claude Code loops —"
+  brand_color: "#2563EB"
+  default_prompt: "Use $autonomous-loops for this task."
+policy:
+  allow_implicit_invocation: true

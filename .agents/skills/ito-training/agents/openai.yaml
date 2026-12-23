@@ -1,0 +1,7 @@
+interface:
+  display_name: "Ito Training"
+  short_description: "Inspect the availability of ML training on a completed Itô"
+  brand_color: "#2563EB"
+  default_prompt: "Use $ito-training for this task."
+policy:
+  allow_implicit_invocation: true

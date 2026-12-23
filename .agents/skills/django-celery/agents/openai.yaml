@@ -1,0 +1,7 @@
+interface:
+  display_name: "Django Celery"
+  short_description: "Django + Celery async task patterns — configuration, task"
+  brand_color: "#2563EB"
+  default_prompt: "Use $django-celery for this task."
+policy:
+  allow_implicit_invocation: true

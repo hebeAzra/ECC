@@ -1,0 +1,7 @@
+interface:
+  display_name: "Taste Distillation"
+  short_description: "Measure a set of reference videos into a reusable style pack -"
+  brand_color: "#2563EB"
+  default_prompt: "Use $taste-distillation for this task."
+policy:
+  allow_implicit_invocation: true

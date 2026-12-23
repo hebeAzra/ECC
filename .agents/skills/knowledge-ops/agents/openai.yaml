@@ -1,0 +1,7 @@
+interface:
+  display_name: "Knowledge Ops"
+  short_description: "Knowledge base management, ingestion, sync, and retrieval"
+  brand_color: "#2563EB"
+  default_prompt: "Use $knowledge-ops for this task."
+policy:
+  allow_implicit_invocation: true

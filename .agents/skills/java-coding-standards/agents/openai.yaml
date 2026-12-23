@@ -1,0 +1,7 @@
+interface:
+  display_name: "Java Coding Standards"
+  short_description: "Java coding standards for Spring Boot and Quarkus services:"
+  brand_color: "#2563EB"
+  default_prompt: "Use $java-coding-standards for this task."
+policy:
+  allow_implicit_invocation: true

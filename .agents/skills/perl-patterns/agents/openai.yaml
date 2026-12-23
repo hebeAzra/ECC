@@ -1,0 +1,7 @@
+interface:
+  display_name: "Perl Patterns"
+  short_description: "Modern Perl 5.36+ idioms, best practices, and conventions for"
+  brand_color: "#2563EB"
+  default_prompt: "Use $perl-patterns for this task."
+policy:
+  allow_implicit_invocation: true

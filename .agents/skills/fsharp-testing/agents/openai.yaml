@@ -1,0 +1,7 @@
+interface:
+  display_name: "Fsharp Testing"
+  short_description: "F# testing patterns with xUnit, FsUnit, Unquote, FsCheck"
+  brand_color: "#2563EB"
+  default_prompt: "Use $fsharp-testing for this task."
+policy:
+  allow_implicit_invocation: true

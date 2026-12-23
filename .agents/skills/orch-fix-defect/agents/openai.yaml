@@ -1,0 +1,7 @@
+interface:
+  display_name: "Orch Fix Defect"
+  short_description: "Orchestrate fixing a bug — reproduce it as a failing regression"
+  brand_color: "#2563EB"
+  default_prompt: "Use $orch-fix-defect for this task."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,7 @@
+interface:
+  display_name: "Android Clean Architecture"
+  short_description: "Clean Architecture patterns for Android and Kotlin"
+  brand_color: "#2563EB"
+  default_prompt: "Use $android-clean-architecture for this task."
+policy:
+  allow_implicit_invocation: true

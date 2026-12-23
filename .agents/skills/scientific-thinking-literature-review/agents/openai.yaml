@@ -1,0 +1,7 @@
+interface:
+  display_name: "Scientific Thinking Literature Review"
+  short_description: "Systematic literature-review workflow for academic, biomedical,"
+  brand_color: "#2563EB"
+  default_prompt: "Use $scientific-thinking-literature-review for this task."
+policy:
+  allow_implicit_invocation: true

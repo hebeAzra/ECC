@@ -1,0 +1,7 @@
+interface:
+  display_name: "Automation Audit Ops"
+  short_description: "Evidence-first automation inventory and overlap audit workflow"
+  brand_color: "#2563EB"
+  default_prompt: "Use $automation-audit-ops for this task."
+policy:
+  allow_implicit_invocation: true

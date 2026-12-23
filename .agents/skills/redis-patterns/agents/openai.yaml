@@ -1,0 +1,7 @@
+interface:
+  display_name: "Redis Patterns"
+  short_description: "Redis data structure patterns, caching strategies, distributed"
+  brand_color: "#2563EB"
+  default_prompt: "Use $redis-patterns for this task."
+policy:
+  allow_implicit_invocation: true

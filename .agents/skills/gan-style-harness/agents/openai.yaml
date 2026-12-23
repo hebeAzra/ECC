@@ -1,0 +1,7 @@
+interface:
+  display_name: "Gan Style Harness"
+  short_description: "GAN-inspired Generator-Evaluator agent harness for building"
+  brand_color: "#2563EB"
+  default_prompt: "Use $gan-style-harness for this task."
+policy:
+  allow_implicit_invocation: true

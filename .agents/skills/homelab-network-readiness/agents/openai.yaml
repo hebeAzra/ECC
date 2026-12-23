@@ -1,0 +1,7 @@
+interface:
+  display_name: "Homelab Network Readiness"
+  short_description: "Readiness checklist for homelab VLAN segmentation, local DNS"
+  brand_color: "#2563EB"
+  default_prompt: "Use $homelab-network-readiness for this task."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,7 @@
+interface:
+  display_name: "Hipaa Compliance"
+  short_description: "HIPAA-specific entrypoint for healthcare privacy and security"
+  brand_color: "#2563EB"
+  default_prompt: "Use $hipaa-compliance for this task."
+policy:
+  allow_implicit_invocation: true

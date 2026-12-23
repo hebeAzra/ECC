@@ -1,0 +1,7 @@
+interface:
+  display_name: "Content Hash Cache Pattern"
+  short_description: "Cache expensive file processing results using SHA-256 content"
+  brand_color: "#2563EB"
+  default_prompt: "Use $content-hash-cache-pattern for this task."
+policy:
+  allow_implicit_invocation: true

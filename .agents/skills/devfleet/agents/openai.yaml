@@ -1,0 +1,7 @@
+interface:
+  display_name: "Devfleet"
+  short_description: "Orchestrate multi-agent coding tasks via Claude DevFleet — plan"
+  brand_color: "#2563EB"
+  default_prompt: "Use $devfleet for this task."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,7 @@
+interface:
+  display_name: "Inherit Legacy Style"
+  short_description: "Prevent AI style drift on legacy projects by scanning the"
+  brand_color: "#2563EB"
+  default_prompt: "Use $inherit-legacy-style for this task."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,7 @@
+interface:
+  display_name: "Finance Billing Ops"
+  short_description: "Evidence-first revenue, pricing, refunds, team-billing, and"
+  brand_color: "#2563EB"
+  default_prompt: "Use $finance-billing-ops for this task."
+policy:
+  allow_implicit_invocation: true

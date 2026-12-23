@@ -1,0 +1,15 @@
+---
+description: "ECC development workflow: research, plan, test, review, then commit"
+alwaysApply: true
+---
+# Development Workflow
+
+Use this sequence for feature work:
+
+1. Research existing code and docs before adding a new implementation.
+2. Plan non-trivial changes. Use the `planner` subagent when a separate plan is useful.
+3. Use a test-first change when the behavior can be tested. Use the `tdd-guide` subagent when a separate test-first pass is useful.
+4. Review the diff after writing code. Use the `code-reviewer` subagent for a separate review, and the `security-reviewer` subagent for auth, input handling, queries, filesystem, external calls, or secrets.
+5. Commit with a conventional message after the relevant checks pass.
+
+Do not assume a slash command, hook, or MCP server is installed. Use the tools and test commands this session actually has.

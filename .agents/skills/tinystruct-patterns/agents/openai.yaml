@@ -1,0 +1,7 @@
+interface:
+  display_name: "Tinystruct Patterns"
+  short_description: "Expert guidance for developing with the tinystruct Java"
+  brand_color: "#2563EB"
+  default_prompt: "Use $tinystruct-patterns for this task."
+policy:
+  allow_implicit_invocation: true

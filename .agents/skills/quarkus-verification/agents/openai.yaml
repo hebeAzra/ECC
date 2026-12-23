@@ -1,0 +1,7 @@
+interface:
+  display_name: "Quarkus Verification"
+  short_description: "Verification loop for Quarkus projects: build, static analysis"
+  brand_color: "#2563EB"
+  default_prompt: "Use $quarkus-verification for this task."
+policy:
+  allow_implicit_invocation: true

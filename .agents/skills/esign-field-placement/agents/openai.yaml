@@ -1,0 +1,7 @@
+interface:
+  display_name: "Esign Field Placement"
+  short_description: "Deterministic method for placing signature, date, and text"
+  brand_color: "#2563EB"
+  default_prompt: "Use $esign-field-placement for this task."
+policy:
+  allow_implicit_invocation: true

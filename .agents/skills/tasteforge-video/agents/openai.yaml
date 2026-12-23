@@ -1,0 +1,7 @@
+interface:
+  display_name: "Tasteforge Video"
+  short_description: "Use for file-driven multimodal image, video, and 3D-asset"
+  brand_color: "#2563EB"
+  default_prompt: "Use $tasteforge-video for this task."
+policy:
+  allow_implicit_invocation: true

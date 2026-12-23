@@ -1,0 +1,7 @@
+interface:
+  display_name: "Generating Python Installer"
+  short_description: "Commercial-grade Python installer expert for Windows: Nuitka"
+  brand_color: "#2563EB"
+  default_prompt: "Use $generating-python-installer for this task."
+policy:
+  allow_implicit_invocation: true

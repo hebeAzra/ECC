@@ -1,0 +1,7 @@
+interface:
+  display_name: "Nutrient Document Processing"
+  short_description: "Process, convert, OCR, extract, redact, sign, and fill"
+  brand_color: "#2563EB"
+  default_prompt: "Use $nutrient-document-processing for this task."
+policy:
+  allow_implicit_invocation: true

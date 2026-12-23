@@ -1,0 +1,7 @@
+interface:
+  display_name: "Skill Comply"
+  short_description: "Visualize whether skills, rules, and agent definitions are"
+  brand_color: "#2563EB"
+  default_prompt: "Use $skill-comply for this task."
+policy:
+  allow_implicit_invocation: true

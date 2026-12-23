@@ -1,0 +1,7 @@
+interface:
+  display_name: "Roundhouse X402"
+  short_description: "Discover x402-paid services and ERC-8004 agent identity via"
+  brand_color: "#2563EB"
+  default_prompt: "Use $roundhouse-x402 for this task."
+policy:
+  allow_implicit_invocation: true

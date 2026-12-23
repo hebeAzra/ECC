@@ -1,0 +1,7 @@
+interface:
+  display_name: "Ml Adoption Playbook"
+  short_description: "End-to-end methodology for AI agents and software engineers to"
+  brand_color: "#2563EB"
+  default_prompt: "Use $ml-adoption-playbook for this task."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,7 @@
+interface:
+  display_name: "Brownfield Retrospective"
+  short_description: "Run the ECC engineering process retroactively against an"
+  brand_color: "#2563EB"
+  default_prompt: "Use $brownfield-retrospective for this task."
+policy:
+  allow_implicit_invocation: true

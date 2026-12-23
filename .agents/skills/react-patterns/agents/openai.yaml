@@ -1,0 +1,7 @@
+interface:
+  display_name: "React Patterns"
+  short_description: "React 18/19 patterns including hooks discipline, server/client"
+  brand_color: "#2563EB"
+  default_prompt: "Use $react-patterns for this task."
+policy:
+  allow_implicit_invocation: true

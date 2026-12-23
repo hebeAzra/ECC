@@ -1,0 +1,7 @@
+interface:
+  display_name: "Gateguard"
+  short_description: "PreToolUse fact-forcing gate that denies the first"
+  brand_color: "#2563EB"
+  default_prompt: "Use $gateguard for this task."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,7 @@
+interface:
+  display_name: "Design System"
+  short_description: "Generate a design system from an existing codebase or audit one"
+  brand_color: "#2563EB"
+  default_prompt: "Use $design-system for this task."
+policy:
+  allow_implicit_invocation: true

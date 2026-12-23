@@ -1,0 +1,7 @@
+interface:
+  display_name: "Frontend Design Direction"
+  short_description: "Set an ECC-specific frontend design direction for production UI"
+  brand_color: "#2563EB"
+  default_prompt: "Use $frontend-design-direction for this task."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,7 @@
+interface:
+  display_name: "Quarkus TDD"
+  short_description: "Test-driven development for Quarkus 3.x LTS using JUnit 5,"
+  brand_color: "#2563EB"
+  default_prompt: "Use $quarkus-tdd for this task."
+policy:
+  allow_implicit_invocation: true

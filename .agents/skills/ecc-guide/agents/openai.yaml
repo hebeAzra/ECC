@@ -1,0 +1,7 @@
+interface:
+  display_name: "Ecc Guide"
+  short_description: "Answer questions about ECC by reading the live repo surface —"
+  brand_color: "#2563EB"
+  default_prompt: "Use $ecc-guide for this task."
+policy:
+  allow_implicit_invocation: true

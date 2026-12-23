@@ -1,0 +1,7 @@
+interface:
+  display_name: "Netmiko Ssh Automation"
+  short_description: "Safe Python Netmiko patterns for read-only collection, bounded"
+  brand_color: "#2563EB"
+  default_prompt: "Use $netmiko-ssh-automation for this task."
+policy:
+  allow_implicit_invocation: true

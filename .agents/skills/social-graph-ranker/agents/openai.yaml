@@ -1,0 +1,7 @@
+interface:
+  display_name: "Social Graph Ranker"
+  short_description: "Weighted social-graph ranking for warm intro discovery, bridge"
+  brand_color: "#2563EB"
+  default_prompt: "Use $social-graph-ranker for this task."
+policy:
+  allow_implicit_invocation: true

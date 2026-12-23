@@ -1,0 +1,7 @@
+interface:
+  display_name: "Laravel Security"
+  short_description: "Laravel security best practices — authentication,"
+  brand_color: "#2563EB"
+  default_prompt: "Use $laravel-security for this task."
+policy:
+  allow_implicit_invocation: true

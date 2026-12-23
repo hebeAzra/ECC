@@ -418,7 +418,7 @@ Skills and agents can use **MCP (Model Context Protocol)** tools to pull in up-t
 ECC ships skill subsets for other harnesses:
 
 - **Codex:** `.agents/skills/` — skills listed in `agents/openai.yaml` are loaded by Codex.
-- **Cursor:** `.cursor/skills/` — a subset of skills is bundled for Cursor.
+- **Cursor:** `.cursor/skills/` — the project skill directory Cursor and Grok Build load. This checkout carries the canonical skill set there.
 
 When you **add a new skill** that should be available on Codex or Cursor:
 

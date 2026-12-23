@@ -1,0 +1,7 @@
+interface:
+  display_name: "Prediction Market Risk Review"
+  short_description: "Review prediction-market, basket, oracle, and trading-agent"
+  brand_color: "#2563EB"
+  default_prompt: "Use $prediction-market-risk-review for this task."
+policy:
+  allow_implicit_invocation: true

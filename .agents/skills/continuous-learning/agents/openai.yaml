@@ -1,0 +1,7 @@
+interface:
+  display_name: "Continuous Learning"
+  short_description: "[DEPRECATED - use continuous-learning-v2] Legacy v1 stop-hook"
+  brand_color: "#2563EB"
+  default_prompt: "Use $continuous-learning for this task."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,7 @@
+interface:
+  display_name: "Living Docs Governance"
+  short_description: "Keep a long-lived project's documentation from rotting by"
+  brand_color: "#2563EB"
+  default_prompt: "Use $living-docs-governance for this task."
+policy:
+  allow_implicit_invocation: true

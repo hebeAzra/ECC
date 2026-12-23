@@ -1,0 +1,7 @@
+interface:
+  display_name: "Kotlin Testing"
+  short_description: "Kotlin testing patterns with Kotest, MockK, coroutine testing,"
+  brand_color: "#2563EB"
+  default_prompt: "Use $kotlin-testing for this task."
+policy:
+  allow_implicit_invocation: true

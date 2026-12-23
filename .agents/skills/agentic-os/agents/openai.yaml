@@ -1,0 +1,7 @@
+interface:
+  display_name: "Agentic Os"
+  short_description: "Build persistent multi-agent operating systems on Claude Code."
+  brand_color: "#2563EB"
+  default_prompt: "Use $agentic-os for this task."
+policy:
+  allow_implicit_invocation: true

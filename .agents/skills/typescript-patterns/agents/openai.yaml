@@ -1,0 +1,7 @@
+interface:
+  display_name: "Typescript Patterns"
+  short_description: "TypeScript patterns for strict, type-safe, maintainable code in"
+  brand_color: "#2563EB"
+  default_prompt: "Use $typescript-patterns for this task."
+policy:
+  allow_implicit_invocation: true

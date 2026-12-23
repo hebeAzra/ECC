@@ -1,0 +1,7 @@
+interface:
+  display_name: "Network Bgp Diagnostics"
+  short_description: "Diagnostics-only BGP troubleshooting patterns for neighbor"
+  brand_color: "#2563EB"
+  default_prompt: "Use $network-bgp-diagnostics for this task."
+policy:
+  allow_implicit_invocation: true

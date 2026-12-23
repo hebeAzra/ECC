@@ -1,0 +1,7 @@
+interface:
+  display_name: "Django TDD"
+  short_description: "Django testing strategies with pytest-django, TDD methodology,"
+  brand_color: "#2563EB"
+  default_prompt: "Use $django-tdd for this task."
+policy:
+  allow_implicit_invocation: true

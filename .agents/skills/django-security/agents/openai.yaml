@@ -1,0 +1,7 @@
+interface:
+  display_name: "Django Security"
+  short_description: "Django security best practices, authentication, authorization,"
+  brand_color: "#2563EB"
+  default_prompt: "Use $django-security for this task."
+policy:
+  allow_implicit_invocation: true

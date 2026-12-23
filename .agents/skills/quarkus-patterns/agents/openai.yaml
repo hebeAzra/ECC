@@ -1,0 +1,7 @@
+interface:
+  display_name: "Quarkus Patterns"
+  short_description: "Quarkus 3.x LTS architecture patterns with Camel for messaging,"
+  brand_color: "#2563EB"
+  default_prompt: "Use $quarkus-patterns for this task."
+policy:
+  allow_implicit_invocation: true

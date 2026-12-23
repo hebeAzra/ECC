@@ -1,0 +1,7 @@
+interface:
+  display_name: "Prompt Caching Strategy"
+  short_description: "Optimize LLM prompt caching hit rate to reduce API costs and"
+  brand_color: "#2563EB"
+  default_prompt: "Use $prompt-caching-strategy for this task."
+policy:
+  allow_implicit_invocation: true

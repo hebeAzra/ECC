@@ -1,0 +1,7 @@
+interface:
+  display_name: "Deepseek Harness Setup"
+  short_description: "Install and operate Everything Claude Code (ECC) on the"
+  brand_color: "#2563EB"
+  default_prompt: "Use $deepseek-harness-setup for this task."
+policy:
+  allow_implicit_invocation: true

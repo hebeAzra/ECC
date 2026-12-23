@@ -1,0 +1,7 @@
+interface:
+  display_name: "Motion Foundations"
+  short_description: "Motion tokens, spring presets, performance rules, device"
+  brand_color: "#2563EB"
+  default_prompt: "Use $motion-foundations for this task."
+policy:
+  allow_implicit_invocation: true

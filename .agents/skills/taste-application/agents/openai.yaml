@@ -1,0 +1,7 @@
+interface:
+  display_name: "Taste Application"
+  short_description: "Generate new video against a distilled style pack and cut it"
+  brand_color: "#2563EB"
+  default_prompt: "Use $taste-application for this task."
+policy:
+  allow_implicit_invocation: true

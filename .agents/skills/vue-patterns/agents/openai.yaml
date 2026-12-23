@@ -1,0 +1,7 @@
+interface:
+  display_name: "Vue Patterns"
+  short_description: "Vue.js 3 Composition API patterns, component architecture,"
+  brand_color: "#2563EB"
+  default_prompt: "Use $vue-patterns for this task."
+policy:
+  allow_implicit_invocation: true

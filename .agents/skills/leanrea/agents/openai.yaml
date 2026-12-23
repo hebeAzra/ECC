@@ -1,0 +1,7 @@
+interface:
+  display_name: "Leanrea"
+  short_description: "Reverse engineers shipped software with bounded local CLI"
+  brand_color: "#2563EB"
+  default_prompt: "Use $leanrea for this task."
+policy:
+  allow_implicit_invocation: true

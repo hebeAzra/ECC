@@ -1,0 +1,7 @@
+interface:
+  display_name: "Contract First"
+  short_description: "Coordinate frontend/backend or service-to-service work through"
+  brand_color: "#2563EB"
+  default_prompt: "Use $contract-first for this task."
+policy:
+  allow_implicit_invocation: true

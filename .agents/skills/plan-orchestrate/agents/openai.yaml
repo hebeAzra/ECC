@@ -1,0 +1,7 @@
+interface:
+  display_name: "Plan Orchestrate"
+  short_description: "Read a plan document, decompose it into steps, classify each"
+  brand_color: "#2563EB"
+  default_prompt: "Use $plan-orchestrate for this task."
+policy:
+  allow_implicit_invocation: true

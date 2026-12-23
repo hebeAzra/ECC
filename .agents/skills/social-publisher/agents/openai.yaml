@@ -1,0 +1,7 @@
+interface:
+  display_name: "Social Publisher"
+  short_description: "Agent-driven scheduling and publishing of social media posts"
+  brand_color: "#2563EB"
+  default_prompt: "Use $social-publisher for this task."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,18 @@
+---
+description: "ECC git workflow: conventional commits and pull request preparation"
+alwaysApply: true
+---
+# Git Workflow
+
+## Commits
+
+Use conventional commits: `<type>: <description>`.
+
+Types: `feat`, `fix`, `refactor`, `docs`, `test`, `chore`, `perf`, `ci`.
+
+## Pull requests
+
+1. Review the full branch diff against the base branch.
+2. Summarize what changed and why.
+3. Include the test plan and what was actually run.
+4. Push the branch with upstream tracking when opening the pull request.

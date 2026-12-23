@@ -1,0 +1,7 @@
+interface:
+  display_name: "Connections Optimizer"
+  short_description: "Reorganize the user's X and LinkedIn network with review-first"
+  brand_color: "#2563EB"
+  default_prompt: "Use $connections-optimizer for this task."
+policy:
+  allow_implicit_invocation: true

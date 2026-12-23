@@ -1,0 +1,7 @@
+interface:
+  display_name: "Llm Trading Agent Security"
+  short_description: "Security patterns for autonomous trading agents with wallet or"
+  brand_color: "#2563EB"
+  default_prompt: "Use $llm-trading-agent-security for this task."
+policy:
+  allow_implicit_invocation: true

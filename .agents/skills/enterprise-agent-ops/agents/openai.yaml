@@ -1,0 +1,7 @@
+interface:
+  display_name: "Enterprise Agent Ops"
+  short_description: "Operational controls for long-lived or cloud-hosted agent"
+  brand_color: "#2563EB"
+  default_prompt: "Use $enterprise-agent-ops for this task."
+policy:
+  allow_implicit_invocation: true

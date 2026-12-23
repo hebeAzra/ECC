@@ -1,0 +1,7 @@
+interface:
+  display_name: "Data Scraper Agent"
+  short_description: "Build a fully automated AI-powered data collection agent for"
+  brand_color: "#2563EB"
+  default_prompt: "Use $data-scraper-agent for this task."
+policy:
+  allow_implicit_invocation: true

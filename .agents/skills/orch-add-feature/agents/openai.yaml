@@ -1,0 +1,7 @@
+interface:
+  display_name: "Orch Add Feature"
+  short_description: "Orchestrate building a brand-new feature end to end — research,"
+  brand_color: "#2563EB"
+  default_prompt: "Use $orch-add-feature for this task."
+policy:
+  allow_implicit_invocation: true

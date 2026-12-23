@@ -1,0 +1,7 @@
+interface:
+  display_name: "Ecc Tools Cost Audit"
+  short_description: "Evidence-first ECC Tools burn and billing audit workflow. Use"
+  brand_color: "#2563EB"
+  default_prompt: "Use $ecc-tools-cost-audit for this task."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,7 @@
+interface:
+  display_name: "Agent Runtime Gateway Smoke Test"
+  short_description: "Verify a local agent API, temporary gateway tunnel, and remote"
+  brand_color: "#2563EB"
+  default_prompt: "Use $agent-runtime-gateway-smoke-test for this task."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,7 @@
+interface:
+  display_name: "Blender Motion State Inspection"
+  short_description: "Inspects Blender characters, rigs, poses, animation"
+  brand_color: "#2563EB"
+  default_prompt: "Use $blender-motion-state-inspection for this task."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,7 @@
+interface:
+  display_name: "Blueprint"
+  short_description: "Turn a one-line objective into a step-by-step construction plan"
+  brand_color: "#2563EB"
+  default_prompt: "Use $blueprint for this task."
+policy:
+  allow_implicit_invocation: true

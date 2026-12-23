@@ -1,0 +1,7 @@
+interface:
+  display_name: "Csharp Testing"
+  short_description: "C# and .NET testing patterns with xUnit, FluentAssertions,"
+  brand_color: "#2563EB"
+  default_prompt: "Use $csharp-testing for this task."
+policy:
+  allow_implicit_invocation: true

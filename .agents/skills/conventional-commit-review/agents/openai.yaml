@@ -1,0 +1,7 @@
+interface:
+  display_name: "Conventional Commit Review"
+  short_description: "Reviews staged changes and drafts a Conventional"
+  brand_color: "#2563EB"
+  default_prompt: "Use $conventional-commit-review for this task."
+policy:
+  allow_implicit_invocation: true

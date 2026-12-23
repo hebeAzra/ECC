@@ -1,0 +1,7 @@
+interface:
+  display_name: "Token Card"
+  short_description: "Render a token-usage stat card from local Claude Code, Codex,"
+  brand_color: "#2563EB"
+  default_prompt: "Use $token-card for this task."
+policy:
+  allow_implicit_invocation: true

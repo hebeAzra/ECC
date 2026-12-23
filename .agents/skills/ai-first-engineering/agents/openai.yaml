@@ -1,0 +1,7 @@
+interface:
+  display_name: "Ai First Engineering"
+  short_description: "Engineering operating model for teams where AI agents generate"
+  brand_color: "#2563EB"
+  default_prompt: "Use $ai-first-engineering for this task."
+policy:
+  allow_implicit_invocation: true

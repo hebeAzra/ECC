@@ -1,0 +1,7 @@
+interface:
+  display_name: "Godot Testing"
+  short_description: "Testing Godot 4 GDScript projects - a zero-dependency headless"
+  brand_color: "#2563EB"
+  default_prompt: "Use $godot-testing for this task."
+policy:
+  allow_implicit_invocation: true

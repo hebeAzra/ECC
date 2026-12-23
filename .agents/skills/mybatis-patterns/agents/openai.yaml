@@ -1,0 +1,7 @@
+interface:
+  display_name: "Mybatis Patterns"
+  short_description: "MyBatis and MyBatis-Spring patterns for mapper design, XML and"
+  brand_color: "#2563EB"
+  default_prompt: "Use $mybatis-patterns for this task."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,7 @@
+interface:
+  display_name: "Ecc Recipes"
+  short_description: "Map a described workflow to the right ECC command group with"
+  brand_color: "#2563EB"
+  default_prompt: "Use $ecc-recipes for this task."
+policy:
+  allow_implicit_invocation: true

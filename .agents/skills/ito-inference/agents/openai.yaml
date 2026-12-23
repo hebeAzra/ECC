@@ -1,0 +1,7 @@
+interface:
+  display_name: "Ito Inference"
+  short_description: "Inspect the availability of model serving on a completed Itô"
+  brand_color: "#2563EB"
+  default_prompt: "Use $ito-inference for this task."
+policy:
+  allow_implicit_invocation: true

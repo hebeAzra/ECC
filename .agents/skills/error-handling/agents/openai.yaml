@@ -1,0 +1,7 @@
+interface:
+  display_name: "Error Handling"
+  short_description: "Patterns for robust error handling across TypeScript, Python,"
+  brand_color: "#2563EB"
+  default_prompt: "Use $error-handling for this task."
+policy:
+  allow_implicit_invocation: true

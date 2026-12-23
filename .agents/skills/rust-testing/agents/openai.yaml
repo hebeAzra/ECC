@@ -1,0 +1,7 @@
+interface:
+  display_name: "Rust Testing"
+  short_description: "Rust testing patterns including unit tests, integration tests,"
+  brand_color: "#2563EB"
+  default_prompt: "Use $rust-testing for this task."
+policy:
+  allow_implicit_invocation: true

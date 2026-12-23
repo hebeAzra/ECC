@@ -1,0 +1,26 @@
+---
+description: "ECC testing: coverage, test-first workflow, and failure triage"
+alwaysApply: true
+---
+# Testing
+
+## Coverage
+
+Aim for 80% coverage on changed behavior. Cover unit behavior, integration points, and the critical user flow when the change has one.
+
+## Test-first workflow
+
+1. Write a test for the behavior and confirm it fails.
+2. Write the smallest implementation that makes it pass.
+3. Refactor while the tests stay green.
+4. Re-run the relevant tests before calling the work done.
+
+In this repository, the full suite is `node tests/run-all.js`. A single file can be run directly, for example `node tests/lib/utils.test.js`.
+
+## Failure triage
+
+Check test isolation, then mocks, then the implementation. Change a test only when the test itself is wrong.
+
+## Structure
+
+Prefer arrange, act, assert. Name tests for the behavior they check.

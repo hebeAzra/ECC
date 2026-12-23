@@ -1,0 +1,7 @@
+interface:
+  display_name: "Benchmark"
+  short_description: "Measure performance baselines and detect regressions across"
+  brand_color: "#2563EB"
+  default_prompt: "Use $benchmark for this task."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,7 @@
+interface:
+  display_name: "Platform Factory"
+  short_description: "Build deterministic OCI images, SBOM/provenance evidence and"
+  brand_color: "#2563EB"
+  default_prompt: "Use $platform-factory for this task."
+policy:
+  allow_implicit_invocation: true

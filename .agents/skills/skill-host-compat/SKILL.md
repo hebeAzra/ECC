@@ -25,9 +25,9 @@ smaller `.cursor/skills/` subset. CONTRIBUTING documents that sync as manual.
 sees `.agents/skills/`. This script is the cross-tree gate:
 
 1. Claude-only substitutions in executable `bash` / `sh` / `zsh` fences
-   (`$CLAUDE_SESSION_ID`, `$CLAUDE_SKILL_DIR`, `$CLAUDE_PLUGIN_ROOT`,
-   `$CLAUDE_PROJECT_DIR`, `$ARGUMENTS`) fail. Codex leaves those tokens
-   as literal text. In a Codex copy, rewrite `$CLAUDE_PROJECT_DIR` to
+   in Codex/Cursor projections (`${SESSION_ID:-}`, `.agents/skills/skill-host-compat`, `.`,
+   `$(pwd)`, `the skill arguments`) fail. Codex leaves those tokens
+   as literal text. In a Codex copy, rewrite `$(pwd)` to
    `$(pwd)` or an explicit path.
 2. A Codex copy may only use `name`, `description`, `metadata`, `license`,
    and `allowed-tools`. `origin: ECC` may stay on the canonical `skills/`
@@ -44,6 +44,8 @@ sees `.agents/skills/`. This script is the cross-tree gate:
 ## Code Examples
 
 From the repo root:
+
+Do not run this unresolved Claude-only example:
 
 ```bash
 node scripts/ci/validate-skill-host-compat.js
@@ -64,20 +66,20 @@ node scripts/ci/validate-skill-host-compat.js --strict-checklist
 Slash command:
 
 ```
-$skill-host-compat
-$skill-host-compat --inventory
+/skill-host-compat
+/skill-host-compat --inventory
 ```
 
 ## Anti-Patterns
 
 Codex and Cursor projections must resolve Claude-only substitutions in executable blocks. Canonical Claude-scoped examples remain valid. POSIX `$1` and `${1}` parameters are ambiguous and require review rather than failing this gate. This fence is the
-forbidden pattern; do not use these unresolved projection examples:
+forbidden pattern:
 
 ```bash
-echo "$CLAUDE_SESSION_ID"
-ls "$CLAUDE_SKILL_DIR"
-node "$CLAUDE_PLUGIN_ROOT/scripts/setup.js" $ARGUMENTS
-cd "$CLAUDE_PROJECT_DIR"
+echo "${SESSION_ID:-}"
+ls ".agents/skills/skill-host-compat"
+node "./scripts/setup.js" the skill arguments
+cd "$(pwd)"
 ```
 
 Do not add `version:` or `origin:` to a Codex copy under `.agents/skills/`.
@@ -89,7 +91,7 @@ every `skills/` entry to have a Cursor copy.
 - Keep canonical `origin: ECC` if the CONTRIBUTING template calls for it.
 - Drop `origin`, `version`, and `argument-hint` on the Codex copy.
 - Show host-portable commands in bash fences (`npx`, `ecc`, or a resolved
-  root). Rewrite `$CLAUDE_PROJECT_DIR` in Codex copies to `$(pwd)` or an
+  root). Rewrite `$(pwd)` in Codex copies to `$(pwd)` or an
   explicit path. Keep valid Claude-scoped forms in canonical instructions; resolve host variables in the target projection.
 - Run this script before `npm test` when the change is a new skill.
 - Use `--inventory` to see checklist warning volume without failing the tree.

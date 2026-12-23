@@ -1,0 +1,7 @@
+interface:
+  display_name: "Orch Change Feature"
+  short_description: "Orchestrate altering an existing, working feature to new"
+  brand_color: "#2563EB"
+  default_prompt: "Use $orch-change-feature for this task."
+policy:
+  allow_implicit_invocation: true

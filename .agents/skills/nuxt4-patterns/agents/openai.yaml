@@ -1,0 +1,7 @@
+interface:
+  display_name: "Nuxt4 Patterns"
+  short_description: "Nuxt 4 app patterns for hydration safety, performance, route"
+  brand_color: "#2563EB"
+  default_prompt: "Use $nuxt4-patterns for this task."
+policy:
+  allow_implicit_invocation: true

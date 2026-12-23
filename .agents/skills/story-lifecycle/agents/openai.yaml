@@ -1,0 +1,7 @@
+interface:
+  display_name: "Story Lifecycle"
+  short_description: "Manage a file-based epic → story → sprint development loop"
+  brand_color: "#2563EB"
+  default_prompt: "Use $story-lifecycle for this task."
+policy:
+  allow_implicit_invocation: true

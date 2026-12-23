@@ -1,0 +1,7 @@
+interface:
+  display_name: "Growth Log"
+  short_description: "Write growth log entries that extract reusable patterns from"
+  brand_color: "#2563EB"
+  default_prompt: "Use $growth-log for this task."
+policy:
+  allow_implicit_invocation: true

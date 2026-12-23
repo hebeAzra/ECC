@@ -1,0 +1,7 @@
+interface:
+  display_name: "Taste"
+  short_description: "Creative-direction layer for music videos and short-form edits"
+  brand_color: "#2563EB"
+  default_prompt: "Use $taste for this task."
+policy:
+  allow_implicit_invocation: true

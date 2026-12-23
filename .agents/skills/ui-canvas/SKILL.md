@@ -1,9 +1,9 @@
 ---
 name: ui-canvas
 description: Preview a UI component mockup in a local browser canvas where the human directly edits it (move, resize, edit text, delete, restyle), switches mobile/desktop/custom viewports, tests it, chats with you, and clicks Save and Finish. You then turn the exported edited markup into the production component. Use before committing or rebuilding a feature just to check a visual change.
+license: MIT
 metadata:
   origin: ECC
-license: MIT
 ---
 
 # UI Canvas
@@ -42,7 +42,7 @@ file. The canvas serves local files only.
 ## How It Works
 
 Invoke the CLI as `ecc-ui-canvas` (bin from the `ecc-universal` package, on
-PATH after a global or plugin install; `node "$CLAUDE_PLUGIN_ROOT/scripts/ui-canvas.js"`
+PATH after a global or plugin install; `node "./scripts/ui-canvas.js"`
 also works). It runs the same detached loopback server as `plan-canvas`
 (`127.0.0.1:4517`), keyed by artifact path; there are no session ids.
 

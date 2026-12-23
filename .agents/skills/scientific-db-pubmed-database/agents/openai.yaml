@@ -1,0 +1,7 @@
+interface:
+  display_name: "Scientific Db Pubmed Database"
+  short_description: "Direct PubMed and NCBI E-utilities search workflows for"
+  brand_color: "#2563EB"
+  default_prompt: "Use $scientific-db-pubmed-database for this task."
+policy:
+  allow_implicit_invocation: true

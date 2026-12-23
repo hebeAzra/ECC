@@ -1,0 +1,7 @@
+interface:
+  display_name: "Network Config Validation"
+  short_description: "Pre-deployment checks for router and switch configuration,"
+  brand_color: "#2563EB"
+  default_prompt: "Use $network-config-validation for this task."
+policy:
+  allow_implicit_invocation: true

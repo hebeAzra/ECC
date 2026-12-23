@@ -1,0 +1,7 @@
+interface:
+  display_name: "Scientific Db Uspto Database"
+  short_description: "USPTO patent and trademark data workflow for official record"
+  brand_color: "#2563EB"
+  default_prompt: "Use $scientific-db-uspto-database for this task."
+policy:
+  allow_implicit_invocation: true

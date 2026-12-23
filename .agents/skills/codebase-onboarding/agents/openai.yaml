@@ -1,0 +1,7 @@
+interface:
+  display_name: "Codebase Onboarding"
+  short_description: "Analyze an unfamiliar codebase and generate a structured"
+  brand_color: "#2563EB"
+  default_prompt: "Use $codebase-onboarding for this task."
+policy:
+  allow_implicit_invocation: true

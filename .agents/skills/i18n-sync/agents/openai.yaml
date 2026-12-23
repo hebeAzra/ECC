@@ -1,0 +1,7 @@
+interface:
+  display_name: "I18n Sync"
+  short_description: "Translate and synchronize application JSON locale files using"
+  brand_color: "#2563EB"
+  default_prompt: "Use $i18n-sync for this task."
+policy:
+  allow_implicit_invocation: true

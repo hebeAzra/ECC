@@ -1,0 +1,7 @@
+interface:
+  display_name: "Rules Distill"
+  short_description: "Scan skills to extract cross-cutting principles and distill"
+  brand_color: "#2563EB"
+  default_prompt: "Use $rules-distill for this task."
+policy:
+  allow_implicit_invocation: true

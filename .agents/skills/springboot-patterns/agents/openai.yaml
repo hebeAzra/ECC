@@ -1,0 +1,7 @@
+interface:
+  display_name: "Springboot Patterns"
+  short_description: "Spring Boot architecture patterns, REST API design, layered"
+  brand_color: "#2563EB"
+  default_prompt: "Use $springboot-patterns for this task."
+policy:
+  allow_implicit_invocation: true

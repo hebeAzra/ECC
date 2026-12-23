@@ -1,0 +1,7 @@
+interface:
+  display_name: "Agent Self Evaluation"
+  short_description: "Use after completing any non-trivial task. The agent self-rates"
+  brand_color: "#2563EB"
+  default_prompt: "Use $agent-self-evaluation for this task."
+policy:
+  allow_implicit_invocation: true

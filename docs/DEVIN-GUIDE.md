@@ -25,7 +25,7 @@ Verified with Devin CLI 3000.14 (`devin plugins info`):
 | Component | Source in `plugins/devin/` | Notes |
 |---|---|---|
 | Manifest | `.devin-plugin/plugin.json` | Plugin name `ecc`; version taken from `package.json` |
-| Skills | `skills/<name>/SKILL.md` | The curated cross-harness set listed in `.agents/skills/` (49 skills), copied from canonical `skills/` |
+| Skills | `skills/<name>/SKILL.md` | The cross-harness set listed in `.agents/skills/` (330 skills: the 329 canonical skills plus `ecc-conventions`), copied from canonical `skills/` when that skill exists |
 | Subagents | `agents/<name>.md` | All 72 ECC agents, exposed as `ecc:<name>`. Devin loads plugin subagents only in local agents (CLI and Desktop), not cloud sessions |
 | Always-on rule | `AGENTS.md` | Copy of the root `AGENTS.md` |
 | MCP servers | `.mcp.json` | The pinned `chrome-devtools` server; requires `npx` and network access on first use |
@@ -84,7 +84,7 @@ node scripts/build-devin-plugin.js --check  # fail if out of date
 - **Hooks:** ECC hooks target Claude Code and other harness formats.
 - **Legacy command shims:** Devin plugins have no commands surface. The `orch-*` and other workflow skills cover the same flows.
 - **Rules packs:** copy the packs you want into a project's `.devin/rules/` and replace `paths:` with Devin `trigger:` frontmatter.
-- **Skills outside the curated set:** the other canonical skills are not bundled, to keep context small.
+- **Skill selection:** the bundle follows `.agents/skills/`. That directory now lists the full canonical skill set, plus `ecc-conventions`.
 
 ## Known limitations
 

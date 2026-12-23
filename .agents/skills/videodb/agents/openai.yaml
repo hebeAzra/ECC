@@ -1,0 +1,7 @@
+interface:
+  display_name: "Videodb"
+  short_description: "Ingest, index, search, edit, and monitor video and audio with"
+  brand_color: "#2563EB"
+  default_prompt: "Use $videodb for this task."
+policy:
+  allow_implicit_invocation: true

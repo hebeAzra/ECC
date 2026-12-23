@@ -1,0 +1,7 @@
+interface:
+  display_name: "Healthcare Emr Patterns"
+  short_description: "EMR/EHR development patterns for healthcare applications."
+  brand_color: "#2563EB"
+  default_prompt: "Use $healthcare-emr-patterns for this task."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,7 @@
+interface:
+  display_name: "Council Multi Model"
+  short_description: "Add one optional external Codex critique after the existing"
+  brand_color: "#2563EB"
+  default_prompt: "Use $council-multi-model for this task."
+policy:
+  allow_implicit_invocation: true

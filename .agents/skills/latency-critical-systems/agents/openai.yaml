@@ -1,0 +1,7 @@
+interface:
+  display_name: "Latency Critical Systems"
+  short_description: "Optimize and verify latency-sensitive systems — realtime"
+  brand_color: "#2563EB"
+  default_prompt: "Use $latency-critical-systems for this task."
+policy:
+  allow_implicit_invocation: true

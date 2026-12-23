@@ -1,0 +1,7 @@
+interface:
+  display_name: "Bengali Nlp"
+  short_description: "Bengali (Bangla) text processing patterns including Unicode"
+  brand_color: "#2563EB"
+  default_prompt: "Use $bengali-nlp for this task."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,7 @@
+interface:
+  display_name: "Evm Token Decimals"
+  short_description: "Prevent silent decimal mismatch bugs across EVM chains. Covers"
+  brand_color: "#2563EB"
+  default_prompt: "Use $evm-token-decimals for this task."
+policy:
+  allow_implicit_invocation: true

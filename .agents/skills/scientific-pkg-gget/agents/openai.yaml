@@ -1,0 +1,7 @@
+interface:
+  display_name: "Scientific Pkg Gget"
+  short_description: "gget CLI and Python workflow for quick genomic database"
+  brand_color: "#2563EB"
+  default_prompt: "Use $scientific-pkg-gget for this task."
+policy:
+  allow_implicit_invocation: true

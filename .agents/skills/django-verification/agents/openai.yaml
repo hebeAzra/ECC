@@ -1,0 +1,7 @@
+interface:
+  display_name: "Django Verification"
+  short_description: "Run the full Django verification loop — environment check,"
+  brand_color: "#2563EB"
+  default_prompt: "Use $django-verification for this task."
+policy:
+  allow_implicit_invocation: true

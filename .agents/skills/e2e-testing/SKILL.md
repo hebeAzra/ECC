@@ -2,6 +2,8 @@
 name: e2e-testing
 description: Playwright E2E testing patterns, Page Object Model, configuration, CI/CD integration, artifact management, and flaky test strategies. Use when writing Playwright tests, structuring page objects, or fixing flaky E2E runs in CI.
 license: MIT
+metadata:
+  origin: ECC
 ---
 
 # E2E Testing Patterns
@@ -117,6 +119,7 @@ const baseURL = 'http://127.0.0.1:3000'
 
 export default defineConfig({
   testDir: './tests/e2e',
+  outputDir: 'artifacts/playwright',
   fullyParallel: true,
   forbidOnly: !!process.env.CI,
   retries: process.env.CI ? 2 : 0,

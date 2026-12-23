@@ -1,0 +1,7 @@
+interface:
+  display_name: "Github Ops"
+  short_description: "GitHub repository operations, automation, and management. Issue"
+  brand_color: "#2563EB"
+  default_prompt: "Use $github-ops for this task."
+policy:
+  allow_implicit_invocation: true

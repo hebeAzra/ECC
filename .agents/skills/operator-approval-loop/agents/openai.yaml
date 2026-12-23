@@ -1,0 +1,7 @@
+interface:
+  display_name: "Operator Approval Loop"
+  short_description: "Operator approval contract with internal filing notices for"
+  brand_color: "#2563EB"
+  default_prompt: "Use $operator-approval-loop for this task."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,7 @@
+interface:
+  display_name: "Homelab Wireguard Vpn"
+  short_description: "WireGuard VPN server setup, peer configuration, key generation,"
+  brand_color: "#2563EB"
+  default_prompt: "Use $homelab-wireguard-vpn for this task."
+policy:
+  allow_implicit_invocation: true

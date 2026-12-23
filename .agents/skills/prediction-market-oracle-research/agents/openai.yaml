@@ -1,0 +1,7 @@
+interface:
+  display_name: "Prediction Market Oracle Research"
+  short_description: "Research prediction markets as data sources or oracle signals"
+  brand_color: "#2563EB"
+  default_prompt: "Use $prediction-market-oracle-research for this task."
+policy:
+  allow_implicit_invocation: true

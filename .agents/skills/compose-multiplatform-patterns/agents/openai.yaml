@@ -1,0 +1,7 @@
+interface:
+  display_name: "Compose Multiplatform Patterns"
+  short_description: "Compose Multiplatform and Jetpack Compose patterns for KMP"
+  brand_color: "#2563EB"
+  default_prompt: "Use $compose-multiplatform-patterns for this task."
+policy:
+  allow_implicit_invocation: true

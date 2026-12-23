@@ -1,0 +1,7 @@
+interface:
+  display_name: "Customs Trade Compliance"
+  short_description: "Codified customs and trade compliance expertise — HS/HTS tariff"
+  brand_color: "#2563EB"
+  default_prompt: "Use $customs-trade-compliance for this task."
+policy:
+  allow_implicit_invocation: true

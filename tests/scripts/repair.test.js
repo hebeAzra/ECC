@@ -57,6 +57,9 @@ function runNode(scriptPath, args = [], options = {}) {
       encoding: 'utf8',
       stdio: ['pipe', 'pipe', 'pipe'],
       timeout: options.timeout || CLI_TIMEOUT_MS,
+      // Cursor and Zed plans now include the full project skill set, and the
+      // JSON report is larger than Node's default 1 MiB buffer.
+      maxBuffer: 8 * 1024 * 1024,
     });
 
     return { code: 0, stdout, stderr: '' };

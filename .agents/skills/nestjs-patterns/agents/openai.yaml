@@ -1,0 +1,7 @@
+interface:
+  display_name: "Nestjs Patterns"
+  short_description: "NestJS architecture patterns for modules, controllers,"
+  brand_color: "#2563EB"
+  default_prompt: "Use $nestjs-patterns for this task."
+policy:
+  allow_implicit_invocation: true

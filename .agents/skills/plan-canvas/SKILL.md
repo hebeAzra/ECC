@@ -1,9 +1,10 @@
 ---
 name: plan-canvas
 description: Open plans and HTML artifacts in a local browser canvas where the human annotates elements, chats, and approves or requests changes without leaving the page. Use when presenting a plan for review, or when feedback like "move this, change that" is easier pointed at than typed.
-metadata:
-  origin: ECC
 license: MIT
+metadata:
+  version: 1.0.0
+  origin: ECC
 ---
 
 # Plan Canvas
@@ -31,7 +32,7 @@ remote URLs. The canvas serves local artifact files only.
 ## How It Works
 
 Invoke the CLI as `ecc-plan-canvas` — the bin shipped by the `ecc-universal`
-package (on PATH after a global/plugin install; `node "$CLAUDE_PLUGIN_ROOT/scripts/plan-canvas.js"`
+package (on PATH after a global/plugin install; `node "./scripts/plan-canvas.js"`
 also works for plugin installs). Run it from the project you are reviewing in;
 it works from any working directory. It manages a detached loopback server
 (`127.0.0.1:4517`) shared by all sessions, keyed by artifact path — no session
@@ -194,3 +195,5 @@ ecc-plan-canvas await <file> --reply "Reworked the risk table."
   and keep the terminal summary to one line.
 - Parsing the canvas chat from state files — everything you need arrives via
   `await`.
+
+Design notes and origin: [docs/design/plan-canvas.md](../../docs/design/plan-canvas.md).

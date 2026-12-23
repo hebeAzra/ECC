@@ -1,0 +1,7 @@
+interface:
+  display_name: "Motion Patterns"
+  short_description: "Production-ready animation patterns for React / Next.js —"
+  brand_color: "#2563EB"
+  default_prompt: "Use $motion-patterns for this task."
+policy:
+  allow_implicit_invocation: true

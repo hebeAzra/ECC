@@ -1,0 +1,7 @@
+interface:
+  display_name: "Codehealth MCP"
+  short_description: "Real-time structural Code Health via CodeScene MCP — review"
+  brand_color: "#2563EB"
+  default_prompt: "Use $codehealth-mcp for this task."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,7 @@
+interface:
+  display_name: "Click Path Audit"
+  short_description: "Trace every user-facing button/touchpoint through its full"
+  brand_color: "#2563EB"
+  default_prompt: "Use $click-path-audit for this task."
+policy:
+  allow_implicit_invocation: true

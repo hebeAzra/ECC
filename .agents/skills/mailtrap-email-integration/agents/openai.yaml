@@ -1,0 +1,7 @@
+interface:
+  display_name: "Mailtrap Email Integration"
+  short_description: "Guides agents through integrating transactional email sending"
+  brand_color: "#2563EB"
+  default_prompt: "Use $mailtrap-email-integration for this task."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,7 @@
+interface:
+  display_name: "Web Perimeter Owasp 2025 Audit"
+  short_description: "Passive, non-destructive web perimeter security auditing mapped"
+  brand_color: "#2563EB"
+  default_prompt: "Use $web-perimeter-owasp-2025-audit for this task."
+policy:
+  allow_implicit_invocation: true

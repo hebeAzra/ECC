@@ -1,0 +1,7 @@
+interface:
+  display_name: "Healthcare Cdss Patterns"
+  short_description: "Clinical Decision Support System (CDSS) development patterns."
+  brand_color: "#2563EB"
+  default_prompt: "Use $healthcare-cdss-patterns for this task."
+policy:
+  allow_implicit_invocation: true

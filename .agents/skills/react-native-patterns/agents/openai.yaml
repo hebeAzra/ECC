@@ -1,0 +1,7 @@
+interface:
+  display_name: "React Native Patterns"
+  short_description: "React Native and Expo app patterns — Expo Router navigation,"
+  brand_color: "#2563EB"
+  default_prompt: "Use $react-native-patterns for this task."
+policy:
+  allow_implicit_invocation: true

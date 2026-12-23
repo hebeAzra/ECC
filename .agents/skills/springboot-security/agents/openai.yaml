@@ -1,0 +1,7 @@
+interface:
+  display_name: "Springboot Security"
+  short_description: "Spring Security best practices for authn/authz, validation,"
+  brand_color: "#2563EB"
+  default_prompt: "Use $springboot-security for this task."
+policy:
+  allow_implicit_invocation: true

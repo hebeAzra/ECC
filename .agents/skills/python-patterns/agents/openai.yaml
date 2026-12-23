@@ -1,0 +1,7 @@
+interface:
+  display_name: "Python Patterns"
+  short_description: "Pythonic idioms, PEP 8 standards, type hints, and best"
+  brand_color: "#2563EB"
+  default_prompt: "Use $python-patterns for this task."
+policy:
+  allow_implicit_invocation: true

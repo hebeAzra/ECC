@@ -1,0 +1,7 @@
+interface:
+  display_name: "Inventory Demand Planning"
+  short_description: "Codified demand planning expertise for multi-location"
+  brand_color: "#2563EB"
+  default_prompt: "Use $inventory-demand-planning for this task."
+policy:
+  allow_implicit_invocation: true

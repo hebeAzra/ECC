@@ -1,0 +1,7 @@
+interface:
+  display_name: "Foundation Models On Device"
+  short_description: "Apple FoundationModels framework for on-device LLM — text"
+  brand_color: "#2563EB"
+  default_prompt: "Use $foundation-models-on-device for this task."
+policy:
+  allow_implicit_invocation: true

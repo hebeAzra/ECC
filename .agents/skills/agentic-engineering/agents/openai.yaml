@@ -1,0 +1,7 @@
+interface:
+  display_name: "Agentic Engineering"
+  short_description: "Operate as an agentic engineer using eval-first execution,"
+  brand_color: "#2563EB"
+  default_prompt: "Use $agentic-engineering for this task."
+policy:
+  allow_implicit_invocation: true

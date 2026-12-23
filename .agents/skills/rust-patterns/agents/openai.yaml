@@ -1,0 +1,7 @@
+interface:
+  display_name: "Rust Patterns"
+  short_description: "Idiomatic Rust patterns, ownership, error handling, traits,"
+  brand_color: "#2563EB"
+  default_prompt: "Use $rust-patterns for this task."
+policy:
+  allow_implicit_invocation: true

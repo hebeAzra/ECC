@@ -1,0 +1,46 @@
+---
+description: "ECC coding style: immutability, file size, errors, validation, and naming"
+alwaysApply: true
+---
+# Coding Style
+
+## Immutability
+
+Create new objects and return copies with changes applied. Do not mutate existing objects in place.
+
+## Design
+
+- Prefer the simplest solution that works.
+- Extract shared logic only when repetition is real.
+- Do not add abstractions, factories, or config options before a second caller needs them.
+
+## File Organization
+
+- Prefer focused files. 200-400 lines is typical; treat 800 lines as a soft ceiling for source files.
+- Test, generated, and vendored files may exceed that ceiling when their role justifies it.
+- Organize by feature or domain, not by file type.
+
+## Error Handling
+
+- Handle errors explicitly.
+- Give UI code a user-facing message and log detailed context on the server.
+- Do not swallow errors silently.
+
+## Input Validation
+
+- Validate input at system boundaries.
+- Use schema validation where the project already has it.
+- Fail fast with a clear error.
+- Do not trust API responses, user input, or file content.
+
+## Naming
+
+- Names should say what a value holds or does.
+- Follow the language or package convention already used in the repository.
+
+## Checklist
+
+- Functions stay small, generally under 50 lines.
+- Avoid nesting deeper than 4 levels; prefer early returns.
+- Use named constants for meaningful thresholds.
+- Do not hardcode secrets or environment-specific values.

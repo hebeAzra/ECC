@@ -1,0 +1,7 @@
+interface:
+  display_name: "Dotnet Patterns"
+  short_description: "Idiomatic C# and .NET patterns, conventions, dependency"
+  brand_color: "#2563EB"
+  default_prompt: "Use $dotnet-patterns for this task."
+policy:
+  allow_implicit_invocation: true

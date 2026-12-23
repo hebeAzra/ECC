@@ -1,0 +1,7 @@
+interface:
+  display_name: "Kotlin Ktor Patterns"
+  short_description: "Ktor server patterns including routing DSL, plugins,"
+  brand_color: "#2563EB"
+  default_prompt: "Use $kotlin-ktor-patterns for this task."
+policy:
+  allow_implicit_invocation: true
